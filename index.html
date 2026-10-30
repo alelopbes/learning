@@ -1,12 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Learning git</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning Git</title>
+  <meta name="description" content="An animated Git & GitHub cheat sheet: repository, clone, branch, commit, push/pull, diff, merge, rebase, merge conflicts, pull requests and issues.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>Learning git</h1>
-    <p>This is a simple website to understand the logic of AI and design</p>
+  <header class="hero" id="top">
+    <p class="eyebrow">Learning Git</p>
+    <h1>Git cheat sheet</h1>
+    <p class="lede">Eleven Git &amp; GitHub concepts. Each one gets a plain-English explanation, things to watch out for, an animated diagram and the best places to learn more.</p>
+    <ul class="toc" id="toc"></ul>
+  </header>
+
+  <main class="concepts" id="concepts"></main>
+
+  <footer class="site-footer">
+    <p>Built with vanilla HTML, CSS, JavaScript and <a href="https://gsap.com/" target="_blank" rel="noopener">GSAP</a>. <a href="#top">Back to the cheat sheet ↑</a></p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="scenes.js" defer></script>
+  <script src="concepts.js" defer></script>
+  <script src="main.js" defer></script>
 </body>
 </html>
